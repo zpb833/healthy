@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>55岁+长青健康指南：自愈与代谢双修</title>
+    <style>
+        :root {
+            --primary-teal: #008080;
+            --accent-gold: #D4AF37;
+            --soft-blue: #E3F2FD;
+            --healing-green: #43A047;
+            --metabolic-orange: #FB8C00;
+            --text-dark: #333;
+            --card-shadow: 0 10px 20px rgba(0,0,0,0.08);
+        }
+
+        body {
+            background-color: #F4F7F6;
+            color: var(--text-dark);
+            font-family: 'Helvetica Neue', Arial, 'PingFang SC', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 顶部导航式标题 */
+        header {
+            background: var(--primary-teal);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: var(--card-shadow);
+        }
+
+        header h1 { font-size: 2rem; margin-bottom: 10px; }
+        header p { font-size: 1.1rem; opacity: 0.9; }
+
+        /* 核心建议卡片 */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .grid-layout { grid-template-columns: 1fr; }
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: var(--card-shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card h2 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+
+        .card h2 span { margin-right: 10px; font-size: 1.8rem; }
+
+        .healing-card { border-left: 8px solid var(--healing-green); }
+        .metabolic-card { border-left: 8px solid var(--metabolic-orange); }
+
+        /* 清单列表风格 */
+        .action-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .action-list li {
+            background: #f9f9f9;
+            margin-bottom: 10px;
+            padding: 12px 15px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .action-list li::before {
+            content: "✓";
+            color: var(--primary-teal);
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* 55岁+ 特别饮食推荐 */
+        .diet-highlight {
+            background: white;
+            margin-top: 30px;
+            border-radius: 25px;
+            padding: 30px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .diet-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .food-item {
+            flex: 1;
+            min-width: 250px;
+            background: var(--soft-blue);
+            padding: 15px;
+            border-radius: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .food-icon {
+            font-size: 2rem;
+            margin-right: 15px;
+            background: white;
+            padding: 10px;
+            border-radius: 50%;
+        }
+
+        .food-info h4 { margin: 0 0 5px 0; color: var(--primary-teal); }
+        .food-info p { margin: 0; font-size: 0.85rem; color: #555; }
+
+        /* 阶段建议区 */
+        .lifestyle-section {
+            background: linear-gradient(135deg, #008080 0%, #004d4d 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 25px;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .lifestyle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .lifestyle-item {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* 脚注 */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .tag {
+            background: var(--accent-gold);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-size: 0.7rem;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>55岁+ 长青健康蓝图</h1>
+        <p>基于《吃出自愈力》与《吃出代谢力》的深度定制建议</p>
+    </header>
+
+    <!-- 第一部分：做什么 -->
+    <div class="grid-layout">
+        <!-- 强化自愈防线 -->
+        <div class="card healing-card">
+            <h2><span>🛡️</span> 稳固防御系统</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">55岁后，免疫和DNA修复是抗癌抗衰的关键。</p>
+            <ul class="action-list">
+                <li><strong>早睡一小时：</strong> 给干细胞修复DNA的时间。</li>
+                <li><strong>摄入多样化纤维：</strong> 喂养随年龄流失的益生菌。</li>
+                <li><strong>减压冥想：</strong> 降低皮质醇对血管生成的干扰。</li>
+                <li><strong>定期日晒：</strong> 激活天然免疫反应。</li>
+            </ul>
+        </div>
+
+        <!-- 激活陈旧代谢 -->
+        <div class="card metabolic-card">
+            <h2><span>🔥</span> 重启代谢活力</h2>
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">55岁后，肌肉流失加快，需重点激活产热脂肪。</p>
+            <ul class="action-list">
+                <li><strong>增加抗阻训练：</strong> 哪怕是举水瓶，也要留住肌肉。</li>
+                <li><strong>冷水刺激：</strong> 洗澡最后30秒换冷水激活棕色脂肪。</li>
+                <li><strong>限时进食（16:8）：</strong> 让线粒体有时间进行“自我吞噬”。</li>
+                <li><strong>保持充足水分：</strong> 水分是脂肪水解的必需媒介。</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 第二部分：吃什么 -->
+    <div class="diet-highlight">
+        <h2 style="text-align: center; color: var(--primary-teal);">🥑 55岁+ 必备“超级食物”清单</h2>
+        <p style="text-align: center; color: #777; margin-bottom: 20px;">这些食物能同时激活多重健康防御并加速代谢</p>
+        
+        <div class="diet-grid">
+            <!-- 十字花科 -->
+            <div class="food-item">
+                <div class="food-icon">🥦</div>
+                <div class="food-info">
+                    <h4>西兰花/芥蓝 <span class="tag">DNA保护</span></h4>
+                    <p>富含萝卜硫素，能激活干细胞并保护血管壁。</p>
+                </div>
+            </div>
+
+            <!-- 深海鱼 -->
+            <div class="food-item">
+                <div class="food-icon">🐟</div>
+                <div class="food-info">
+                    <h4>鲭鱼/三文鱼 <span class="tag">抗炎代谢</span></h4>
+                    <p>Omega-3不仅抗炎，还能将有害白脂肪转化为产热米色脂肪。</p>
+                </div>
+            </div>
+
+            <!-- 发酵食品 -->
+            <div class="food-item">
+                <div class="food-icon">🥣</div>
+                <div class="food-info">
+                    <h4>纳豆/酸菜/味噌 <span class="tag">微生态</span></h4>
+                    <p>为肠道补充活菌，协助55岁后的激素调节和情绪管理。</p>
+                </div>
+            </div>
+
+            <!-- 浆果类 -->
+            <div class="food-item">
+                <div class="food-icon">🫐</div>
+                <div class="food-info">
+                    <h4>蓝莓/黑莓 <span class="tag">干细胞再生</span></h4>
+                    <p>含有花青素，能对抗氧化应激，维持视网膜血管健康。</p>
+                </div>
+            </div>
+
+            <!-- 香料类 -->
+            <div class="food-item">
+                <div class="food-icon">🌶️</div>
+                <div class="food-info">
+                    <h4>辣椒/姜黄/肉桂 <span class="tag">燃脂</span></h4>
+                    <p>辣椒素直接激活棕色脂肪产热，适合基础代谢下降的人群。</p>
+                </div>
+            </div>
+
+            <!-- 坚果类 -->
+            <div class="food-item">
+                <div class="food-icon">🌰</div>
+                <div class="food-info">
+                    <h4>核桃/腰果 <span class="tag">线粒体</span></h4>
+                    <p>提供优质脂肪和矿物质，喂养细胞发电站。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三部分：生活节奏建议 -->
+    <div class="lifestyle-section">
+        <h3>55岁后的 5x5x5 黄金节奏</h3>
+        <div class="lifestyle-grid">
+            <div class="lifestyle-item">
+                <h4>每天5种色彩</h4>
+                <p>不同颜色的植物化学素激活不同的防御门禁。</p>
+            </div>
+            <div class="lifestyle-item">
+                <h4>每周5次微动</h4>
+                <p>不求剧烈，求持续。快走、太极、瑜伽皆可。</p>
+            </div>
+            <div class="lifestyle-item">
+                <h4>每餐5分克制</h4>
+                <p>晚饭吃早、吃少，给肝脏代谢减负。</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>本指南仅供参考。在重大饮食或运动习惯改变前，请咨询您的家庭医生。</p>
+        <p>&copy; 2024 健康科普编辑部 · 威廉·李营养学实践版</p>
+    </footer>
+</div>
+
+</body>
+</html>
